@@ -1,0 +1,15 @@
+[package]
+name = "pico_runner"
+version = "0.1.0"
+edition = "2021"
+
+[[bin]]
+name = "pico_runner"
+path = "src/main.rs"
+
+[dependencies]
+core_logic = { path = "../core_logic" }
+rp2040-hal = "0.10"
+cortex-m = "0.7"
+cortex-m-rt = "0.7"
+panic-halt = "0.2"

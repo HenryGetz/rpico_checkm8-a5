@@ -1,0 +1,10 @@
+[package]
+name = "core_logic"
+version = "0.1.0"
+edition = "2021"
+
+[lib]
+name = "core_logic"
+path = "src/lib.rs"
+
+[dependencies]
